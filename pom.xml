@@ -9,8 +9,8 @@
 	</parent>
 	<groupId>com.bryce</groupId>
 	<artifactId>emp</artifactId>
-	<version>v14</version>
-	<packaging>jar</packaging>
+	<version>5</version>
+	<packaging>war</packaging>
 	<name>emp</name>
 	<description>Demo project for Spring Boot</description>
 	<properties>
@@ -71,11 +71,6 @@
 			<groupId>javax.servlet</groupId>
 			<artifactId>javax.servlet-api</artifactId>
 			<scope>provided</scope>
-		</dependency>
-			
-		<dependency>
-    		<groupId>javax.servlet</groupId>
-    		<artifactId>jstl</artifactId>
 		</dependency>
 		<!--添加Tomcat依赖模块.-->
 		<dependency>
@@ -143,9 +138,12 @@
 		<plugins>
 			<!-- 一定要注意mvn的插件一定是1.4.2.RELEASE,否则jsp访问不到 -->
 			<plugin>
-				<groupId>org.springframework.boot</groupId>
-				<artifactId>spring-boot-maven-plugin</artifactId>
-				<version>1.4.2.RELEASE</version>
+  				<groupId>org.springframework.boot</groupId>
+  				<artifactId>spring-boot-maven-plugin</artifactId>
+  				<version>1.4.2.RELEASE</version>
+  				<configuration>
+    				<skip>true</skip>
+  				</configuration>
 			</plugin>
 		</plugins>
 
